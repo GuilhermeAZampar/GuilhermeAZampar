@@ -39,10 +39,12 @@ No meu tempo livre, gosto de treinar na **academia**, escutar álbuns de **rock 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis_Cache-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-**Machine Learning & Dados:**  
+**IA, Machine Learning & Dados:**  
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white)
 
 **Testes, DevOps, Logs & Containers:**  
 ![PyTest](https://img.shields.io/badge/PyTest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
@@ -64,6 +66,7 @@ No meu tempo livre, gosto de treinar na **academia**, escutar álbuns de **rock 
 | 💳 **Previsão de Aprovação de Crédito (ML)** | Python / Scikit-learn / Pandas / NumPy / Joblib / FastAPI / React / Vite | [Acessar Repositório](https://github.com/GuilhermeAZampar/Machine-Learning-Classifica-o-Cr-dito) |
 | 🏠 **Previsão de Preço de Casas (ML)** | Python / Scikit-learn / Pandas / NumPy / Joblib / FastAPI / React / Vite | [Acessar Repositório](https://github.com/GuilhermeAZampar/Machine-Learning-Regressao-Linear) |
 | 🤘 **Recomendação de Bandas (ML)** | Python / Scikit-learn / Pandas / Joblib / FastAPI / React / Vite | [Acessar Repositório](https://github.com/GuilhermeAZampar/ml-recomendacao-bandas) |
+| 🤖 **Ollama Memory Chatbot (LLM)** | Python / Ollama / Llama 3.2 / JSON Schema | [Acessar Repositório](COLE_O_LINK_AQUI) |
 | 🎸 **Projeto Bandas** | Python / Django / ORM / SQLite / HTML / CSS / JavaScript / Testes | [Acessar Repositório](https://github.com/GuilhermeAZampar/Projeto-Bandas) |
 | 🔴 **Pokédex Full Stack** | Python / Flask / React / Vite / SQLAlchemy / SQLite / Redis / Flask-Migrate / Docker / CSS | [Acessar Repositório](https://github.com/GuilhermeAZampar/APIPokemonsFlaks) |
 | 📄 **Currículo Virtual** | Python / Django / ORM / HTML / CSS / Docker / Vercel | [Acessar Repositório](https://github.com/GuilhermeAZampar/Projeto_CV_Virutal) |
