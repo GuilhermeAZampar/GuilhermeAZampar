@@ -63,6 +63,7 @@ No meu tempo livre, gosto de treinar na **academia**, escutar álbuns de **rock 
 | :--- | :--- | :---: |
 | 💰 **Sistema Financeiro Full Stack** | Python / Flask / React / TypeScript / PostgreSQL / SQLAlchemy / Flask-Migrate / Docker / GitHub Actions | [Acessar Repositório](https://github.com/GuilhermeAZampar/Sistema_financeiro) |
 | 📚 **Projeto Livraria** | Python / FastAPI / React / Vite / SQLAlchemy / SQLite / Redis / Celery / Kafka / Elasticsearch / Docker / Kubernetes / PyTest / GitHub Actions | [Acessar Repositório](https://github.com/GuilhermeAZampar/ProjetoLivraria) |
+| 🚗 **Previsão de Preço de Carros (ML)** | Python / Scikit-learn / Pandas / Joblib / PostgreSQL / SQLAlchemy / FastAPI / React / Vite | [Acessar Repositório](https://github.com/GuilhermeAZampar/ml-preco-carros) |
 | 💳 **Previsão de Aprovação de Crédito (ML)** | Python / Scikit-learn / Pandas / NumPy / Joblib / FastAPI / React / Vite | [Acessar Repositório](https://github.com/GuilhermeAZampar/Machine-Learning-Classifica-o-Cr-dito) |
 | 🏠 **Previsão de Preço de Casas (ML)** | Python / Scikit-learn / Pandas / NumPy / Joblib / FastAPI / React / Vite | [Acessar Repositório](https://github.com/GuilhermeAZampar/Machine-Learning-Regressao-Linear) |
 | 🤘 **Recomendação de Bandas (ML)** | Python / Scikit-learn / Pandas / Joblib / FastAPI / React / Vite | [Acessar Repositório](https://github.com/GuilhermeAZampar/ml-recomendacao-bandas) |
